@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Two interactive project demos from my Android portfolio. Explore file sharing and image editing in your browser.">
+<title>Android portfolio · @ehagiwillis</title>
+<link rel="stylesheet" href="style.css">
+<script src="demo.js" defer></script>
+</head>
+<body><main>
+<nav><strong>@ehagiwillis</strong><a href="https://github.com/ehagiwillis">GitHub profile ↗</a></nav>
+<header><small>Android development &nbsp; / &nbsp; Kotlin</small>
+<h1>Tools for everyday work.</h1>
+<p>I build Android apps for sharing files and creating media. Try two of my projects below with free, browser-based demos.</p></header>
+<section aria-label="Selected projects">
+<article id="send-demo"><small>01 &nbsp; / &nbsp; File sharing</small><h2>Alpha Send</h2>
+<p>Share files directly with a nearby device or a browser. The Android project includes peer discovery, a transfer service and a web portal.</p>
+<div class="demo">
+<label class="line">Destination <select id="peer"><option>Studio laptop</option><option>Android tablet</option><option>Web browser</option></select></label>
+<div id="items">
+<label><span><input type="checkbox" checked>Brand guide.pdf</span><span>2.4 MB</span></label>
+<label><span><input type="checkbox">Launch film.mp4</span><span>18.2 MB</span></label>
+<label><span><input type="checkbox" checked>App icon.png</span><span>0.8 MB</span></label>
+</div>
+<progress id="bar" aria-label="Simulated transfer" max="100" value="0"></progress>
+<output id="status" aria-live="off"></output>
+<p>Choose sample files and pause or resume a simulated transfer. No files leave this page.</p>
+<button id="send">Simulate transfer</button>
+</div><aside>Android project · Kotlin · Networking · Background services</aside></article>
+<article id="toolkit-demo"><small>02 &nbsp; / &nbsp; Media utilities</small><h2>Alpha Toolkit</h2>
+<p>Edit images, add watermarks and build PDFs on Android. Try the watermark editor here on a sample landscape.</p>
+<div class="demo">
+<canvas id="art" width="900" height="600" aria-label="Sunset over layered mountain ridges with your watermark"></canvas>
+<label class="line">Watermark <input type="text" id="mark" maxlength="32" value="ALPHA STUDIO"></label>
+<label class="line">Position <select id="place"><option value="right">Bottom right</option><option value="left">Bottom left</option></select></label>
+<label class="line" for="opacity">Opacity <output id="level"></output></label>
+<input id="opacity" type="range" min="0" max="100" value="80">
+<button id="save">Download sample PNG</button>
+</div><aside>Android project · Kotlin · Image processing · PDF generation</aside></article>
+</section>
+<footer><span>These browser demos illustrate features from private Android projects.</span><a href="#top">Back to top ↑</a></footer>
+</main></body></html>
