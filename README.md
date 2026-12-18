@@ -1,6 +1,8 @@
-# @ehagiwillis · Android developer
+# Software Developer - THE CURRENCY ALPHA LLC
 
-I build Android apps in Kotlin for sharing files and working with media. I’m interested in Android development roles where I can work on device connectivity, background tasks and mobile editing tools.
+I build software that helps people share files across devices and edit media on their phones. My current projects use Kotlin for Android and JavaScript for interactive browser demos.
+
+I’m open to software development roles focused on mobile apps, device connectivity and media tools.
 
 ## Selected projects
 
