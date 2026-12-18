@@ -2,7 +2,7 @@
 
 I build web interfaces, Android apps and MetaTrader tools. I work from written briefs and provide tested changes with setup notes.
 
-[Explore my portfolio](https://ehagiwillis.github.io/ehagiwillis/?src=readme) · [Telegram](https://t.me/MQLDeveloperr?text=Hi!%20I%20found%20your%20GitHub%20README%20and%20would%20like%20to%20discuss%20a%20software%20project.) · [X](https://x.com/itsthatfxThe1)
+[Explore my portfolio](https://ehagiwillis.github.io/ehagiwillis/?src=readme) · [X](https://x.com/itsthatfxThe1)
 
 ## Selected projects
 
@@ -42,4 +42,4 @@ The Android apps are private. This repository contains independent HTML, CSS and
 
 ## Contact
 
-[Message me on Telegram](https://t.me/MQLDeveloperr?text=Hi!%20I%20found%20your%20GitHub%20README%20and%20would%20like%20to%20discuss%20a%20software%20project.). Send the platform, what you want to change and your deadline. For a bug, include the steps to reproduce it. Please omit passwords and account details.
+[Message me on X](https://x.com/itsthatfxThe1). Send the platform, what you want to change and your deadline. For a bug, include the steps to reproduce it. Please omit passwords and account details.
