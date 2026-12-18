@@ -18,8 +18,18 @@ An Android workspace for editing images, applying watermarks and building PDF do
 
 [Try the free watermark editor](https://ehagiwillis.github.io/ehagiwillis/#toolkit-demo) · Adjust the text, position and opacity, then download a sample PNG.
 
+### Alpha OS
+
+Alpha OS is a live Linux system in development. Version 0.1 focuses on booting from an ISO image so the desktop can be explored without installing it on a hard drive.
+
+**In development** · Live Linux · ISO boot · Virtual machine testing planned
+
 ## About the demos
 
 The Android apps are private. This repository contains independent HTML, CSS and JavaScript demos. Both run in the browser without a sign-in. The transfer uses simulated data and the editor generates a landscape locally with Canvas.
 
 [Explore both demos](https://ehagiwillis.github.io/ehagiwillis/)
+
+## Contact
+
+[Message me on Telegram](https://t.me/MQLDeveloperr) with a project brief, the target platform and your deadline.
