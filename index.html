@@ -12,7 +12,7 @@
 <nav><strong>@ehagiwillis</strong><a target="_blank" rel="noopener noreferrer" data-event="profile" href="https://github.com/ehagiwillis">GitHub profile ↗</a></nav>
 <header><strong class="identity">Software Developer - THE CURRENCY ALPHA LLC</strong>
 <h1>Apps, interfaces and MT5 tools.</h1>
-<p>I build web interfaces, Android apps and MetaTrader tools. I work from written briefs and provide tested changes with setup notes.</p><p><a target="_blank" rel="noopener noreferrer" data-event="brief" style="color:inherit" href="https://t.me/MQLDeveloperr">Send a project brief on Telegram ↗</a></p></header>
+<p>I build web interfaces, Android apps and MetaTrader tools. I work from written briefs and provide tested changes with setup notes.</p><p><a target="_blank" rel="noopener noreferrer" data-event="brief" style="color:inherit" href="https://x.com/itsthatfxThe1">Send a project brief on X ↗</a></p></header>
 <section aria-label="Selected projects">
 <article id="send-demo"><small>01 &nbsp; / &nbsp; File sharing</small><h2>Alpha Send</h2>
 <p>Share files directly with a nearby device or a browser. The Android project includes peer discovery, a transfer service and a web portal.</p>
@@ -38,11 +38,11 @@
 <input id="opacity" type="range" min="0" max="100" value="80">
 <button id="save">Download sample PNG</button>
 </div><aside>Android project · Kotlin · Image processing · PDF generation</aside></article>
-<article id="mt5"><small>03 &nbsp; / &nbsp; Trading software</small><h2>THE CURRENCY ALPHA</h2><p>Compare strategy settings across symbols, filter setups in the ledger and review a pending action before starting the engine. I built this three-panel MT5 Expert Advisor and offer custom EA development, debugging and dashboard work.</p><aside><a target="_blank" rel="noopener noreferrer" data-event="mt5" style="color:inherit" href="https://t.me/MQLDeveloperr">Discuss an MT5 project ↗</a></aside></article>
+<article id="mt5"><small>03 &nbsp; / &nbsp; Trading software</small><h2>THE CURRENCY ALPHA</h2><p>Compare strategy settings across symbols, filter setups in the ledger and review a pending action before starting the engine. I built this three-panel MT5 Expert Advisor and offer custom EA development, debugging and dashboard work.</p><aside><a target="_blank" rel="noopener noreferrer" data-event="mt5" style="color:inherit" href="https://x.com/itsthatfxThe1">Discuss an MT5 project on X ↗</a></aside></article>
 <article id="alpha-music"><small>04 &nbsp; / &nbsp; Music software</small><h2>Alpha Music</h2><p>Alpha Music for Windows and Android combines synced lyrics, offline playback, song identification and listening statistics. In Alpha Battles, listeners compare two artists by voting track by track.</p><aside><a target="_blank" rel="noopener noreferrer" data-event="music" style="color:inherit" href="https://x.com/itsthatfxThe1/status/2133636630007193708">View the app on X ↗</a></aside></article>
 <article id="alpha-os" style="grid-column:1/-1"><small>05 &nbsp; / &nbsp; Operating systems</small><h2>Alpha OS</h2>
 <p>Alpha OS is a live Linux system in development. Version 0.1 focuses on booting from an ISO image so the desktop can be explored without installing it on a hard drive.</p>
-<aside>Version 0.1 · In development · <a target="_blank" rel="noopener noreferrer" data-event="os" href="https://t.me/MQLDeveloperr" style="color:inherit">Discuss a project on Telegram ↗</a></aside></article>
+<aside>Version 0.1 · In development · <a target="_blank" rel="noopener noreferrer" data-event="os" href="https://x.com/itsthatfxThe1" style="color:inherit">Discuss Alpha OS on X ↗</a></aside></article>
 </section>
 <footer><span>Send the platform, what you want to change and your deadline. For a bug, include the steps to reproduce it. Please omit passwords and account details.</span><a href="#top">Back to top ↑</a></footer>
 <p style="font-size:0.9rem">Outbound clicks are counted by day, source and button. No visitor identifiers are stored in the counter.</p></main>
@@ -53,14 +53,8 @@
   const sources = {'github.com':'github','t.me':'telegram','web.telegram.org':'telegram','x.com':'x','t.co':'x'};
   const source = ['github','readme','telegram','x'].includes(query.get('src')) ? query.get('src') : sources[ref] || 'direct';
   const mode = query.get('qa') === '1' ? 'test' : 'live';
-  const topics = {brief:'a software project', mt5:'an MT5 project', os:'Alpha OS'};
   for (const a of document.querySelectorAll('a[data-event]')) {
     const key = a.dataset.event;
-    if (topics[key]) {
-      const dest = new URL(a.href);
-      dest.searchParams.set('text','Hi! I found you through '+(source === 'direct' ? 'your portfolio' : source + ' via your portfolio')+' and would like to discuss '+topics[key]+'.');
-      a.href = dest.href;
-    }
     function count(e) {
       if (!e.isTrusted || e.button > 1 || Date.now() >= Date.UTC(2027,1,1)) return;
       fetch('https://alpha-contact-counts-ehw.obaga1212.chatgpt.site/'+mode+'/'+source+'/'+key, {method:'POST',credentials:'omit',mode:'no-cors',keepalive:true,referrerPolicy:'no-referrer'}).catch(()=>{});
