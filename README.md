@@ -1,10 +1,20 @@
 # Software Developer - THE CURRENCY ALPHA LLC
 
-I build software that helps people share files across devices and edit media on their phones. My current projects use Kotlin for Android and JavaScript for interactive browser demos.
+I build web interfaces, Android apps and MetaTrader tools. I work from written briefs and provide tested changes with setup notes.
 
-I’m open to software development roles focused on mobile apps, device connectivity and media tools.
+[Explore my portfolio](https://ehagiwillis.github.io/ehagiwillis/) · [Telegram](https://t.me/MQLDeveloperr) · [X](https://x.com/itsthatfxThe1)
 
 ## Selected projects
+
+### THE CURRENCY ALPHA
+
+Compare strategy settings across symbols, filter setups in the ledger and review a pending action before starting the engine. I built this three-panel MT5 Expert Advisor and offer custom EA development, debugging and dashboard work.
+
+### Alpha Music
+
+Alpha Music for Windows and Android combines synced lyrics, offline playback, song identification and listening statistics. In Alpha Battles, listeners compare two artists by voting track by track.
+
+[See Alpha Music in action](https://x.com/itsthatfxThe1/status/2133636630007193708)
 
 ### Alpha Send
 
@@ -32,4 +42,4 @@ The Android apps are private. This repository contains independent HTML, CSS and
 
 ## Contact
 
-[Message me on Telegram](https://t.me/MQLDeveloperr) with a project brief, the target platform and your deadline.
+[Message me on Telegram](https://t.me/MQLDeveloperr). Send the platform, what you want to change and your deadline. For a bug, include the steps to reproduce it. Please omit passwords and account details.
