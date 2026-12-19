@@ -3,16 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Software Developer - THE CURRENCY ALPHA LLC. Explore Alpha OS and try the Alpha Send and Alpha Toolkit browser demos.">
-<title>Software Developer - THE CURRENCY ALPHA LLC · @ehagiwillis</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Software Developer - THE CURRENCY ALPHA LLC. Try Alpha Music, Alpha Send, Alpha Toolkit and Alpha Launcher.">
+<title>Software Developer - THE CURRENCY ALPHA LLC · @THECURRENCYALPHALLC</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"><script src="music.js" defer></script>
 <script src="demo.js" defer></script>
 </head>
 <body><main>
-<nav><strong>@ehagiwillis</strong><a target="_blank" rel="noopener noreferrer" data-event="profile" href="https://github.com/ehagiwillis">GitHub profile ↗</a></nav>
-<header><strong class="identity">Software Developer - THE CURRENCY ALPHA LLC</strong>
-<h1>Apps, interfaces and MT5 tools.</h1>
-<p>I build web interfaces, Android apps and MetaTrader tools. I work from written briefs and provide tested changes with setup notes.</p><p><a target="_blank" rel="noopener noreferrer" data-event="brief" style="color:inherit" href="https://x.com/itsthatfxThe1">Send a project brief on X ↗</a></p></header>
+<nav><a href="#top" class="brand"><b>Λ</b> THE CURRENCY ALPHA LLC</a><div><a href="#projects">Work</a> <a data-event="profile" href="https://github.com/ehagiwillis">GitHub ↗</a> <a class="contact" data-event="brief" href="https://t.me/THECURRENCYALPHALLC">Telegram ↗</a></div></nav>
+<header id="feature">
+<div id="alpha-music">
+<small>Featured project &nbsp; / &nbsp; Interactive prototype</small>
+<h1>Alpha<br>Music<span>.</span></h1>
+<p>Two tracks. Three rounds. You pick the winner.</p>
+<button id="enter" aria-controls="battle" aria-expanded="false">Open Alpha Battles ↘</button>
+</div>
+<div id="player">
+<img id="thumb" src="night.png" alt="">
+<div><strong id="song">After Hours</strong><br><small>Original demo mix</small></div>
+<button id="listen">▶ Play mix</button>
+<button id="next" aria-label="Switch tracks">⇄</button>
+<input type="range" id="seek" aria-label="Track position" min="0" max="15.99" step="0.01" value="0">
+<output id="clock">0:00 / 0:16</output>
+</div>
+</header>
+<div id="battle" hidden>
+<div class="line"><small id="round">Round 1 / 3</small><strong id="score">0 : 0</strong><button id="restart">Reset</button></div>
+<h2>Alpha Battles</h2><p id="result" aria-live="polite">Listen to both mixes to unlock voting.</p>
+<div class="duel">
+<div><img src="night.png" alt="Headphones illuminated in warm amber"><h3>After Hours</h3><button data-track="0">▶ Listen</button> <button data-vote="0" disabled>Vote A</button></div>
+<div><img src="blue.png" alt="Headphones illuminated in deep blue"><h3>Blue Orbit</h3><button data-track="1">▶ Listen</button> <button data-vote="1" disabled>Vote B</button></div>
+</div><aside>Three variations generated with Web Audio. Votes stay in this tab.</aside>
+</div>
+<div class="byline"><strong>Software Developer - THE CURRENCY ALPHA LLC</strong><a data-event="brief" href="https://t.me/THECURRENCYALPHALLC">@THECURRENCYALPHALLC ↗</a></div>
+<p class="intro">I build software for Windows, Android and the web. Alpha Music pairs a local music library with playlists and artist battles. The browser prototype above lets you try a short listening session. <a href="https://x.com/itsthatfxThe1/status/2133636630007193708" data-event="music">Watch the native app ↗</a></p>
+<h2 id="projects">More projects</h2>
 <section aria-label="Selected projects">
 <article id="send-demo"><small>01 &nbsp; / &nbsp; File sharing</small><h2>Alpha Send</h2>
 <p>Share files directly with a nearby device or a browser. The Android project includes peer discovery, a transfer service and a web portal.</p>
@@ -38,11 +62,16 @@
 <input id="opacity" type="range" min="0" max="100" value="80">
 <button id="save">Download sample PNG</button>
 </div><aside>Android project · Kotlin · Image processing · PDF generation</aside></article>
-<article id="mt5"><small>03 &nbsp; / &nbsp; Trading software</small><h2>THE CURRENCY ALPHA</h2><p>Compare strategy settings across symbols, filter setups in the ledger and review a pending action before starting the engine. I built this three-panel MT5 Expert Advisor and offer custom EA development, debugging and dashboard work.</p><aside><a target="_blank" rel="noopener noreferrer" data-event="mt5" style="color:inherit" href="https://x.com/itsthatfxThe1">Discuss an MT5 project on X ↗</a></aside></article>
-<article id="alpha-music"><small>04 &nbsp; / &nbsp; Music software</small><h2>Alpha Music</h2><p>Alpha Music for Windows and Android combines synced lyrics, offline playback, song identification and listening statistics. In Alpha Battles, listeners compare two artists by voting track by track.</p><aside><a target="_blank" rel="noopener noreferrer" data-event="music" style="color:inherit" href="https://x.com/itsthatfxThe1/status/2133636630007193708">View the app on X ↗</a></aside></article>
-<article id="alpha-os" style="grid-column:1/-1"><small>05 &nbsp; / &nbsp; Operating systems</small><h2>Alpha OS</h2>
-<p>Alpha OS is a live Linux system in development. Version 0.1 focuses on booting from an ISO image so the desktop can be explored without installing it on a hard drive.</p>
-<aside>Version 0.1 · In development · <a target="_blank" rel="noopener noreferrer" data-event="os" href="https://x.com/itsthatfxThe1" style="color:inherit">Discuss Alpha OS on X ↗</a></aside></article>
+<article id="alpha-os"><small>03 &nbsp; / &nbsp; Linux</small><h2>Alpha OS</h2>
+<div class="wall"><div>Λ &nbsp; Alpha OS <span>Live USB</span></div><strong>Welcome</strong><span>Live guest</span></div>
+<p>A Debian-based live system with a custom sign-in screen and a glass desktop. The 0.1 image has been built. Boot testing is paused.</p><aside>Design preview · No live session or ISO download</aside></article>
+<article id="launcher"><small>04 &nbsp; / &nbsp; Android</small><h2>Alpha Launcher</h2>
+<div class="wall phone"><div id="pill">♫ &nbsp; Alpha Island</div><strong>09:41</strong><span>Home screen concept</span></div>
+<label>Move Alpha Island<input type="range" aria-label="Island horizontal position" min="0" max="100" value="50" oninput="document.getElementById('pill').style.left=this.value+'%'"></label>
+<p>Adjust the floating music control for different camera positions. This interactive sketch illustrates the Android launcher’s layout.</p></article>
+<article id="mt5"><small>05 &nbsp; / &nbsp; MetaTrader 5</small><h2>THE CURRENCY ALPHA</h2><p>A three-panel Expert Advisor for comparing strategy settings, filtering the ledger and reviewing a pending action before starting the engine.</p><aside>Private MQL5 project · <a data-event="mt5" href="https://t.me/THECURRENCYALPHALLC">Discuss a build ↗</a></aside></article>
+<article id="central"><small>06 &nbsp; / &nbsp; Windows</small><h2>Alpha Central Command</h2><p>A Windows tray dashboard for checking inquiries and activity without keeping multiple inbox windows open.</p><aside>Private desktop utility · C#</aside></article>
+<article id="glass-tools" style="grid-column:1/-1"><small>07 &nbsp; / &nbsp; Desktop tools</small><h2>Glass desktop tools</h2><p>Windows utilities for custom icons, menus and window styling. Built for an existing desktop setup using Freefall and WacOS.</p></article>
 </section>
 <footer><span>Send the platform, what you want to change and your deadline. For a bug, include the steps to reproduce it. Please omit passwords and account details.</span><a href="#top">Back to top ↑</a></footer>
 <p style="font-size:0.9rem">Outbound clicks are counted by day, source and button. No visitor identifiers are stored in the counter.</p></main>
@@ -64,3 +93,4 @@
   }
 })();
 </script></body></html>
+

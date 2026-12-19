@@ -1,45 +1,33 @@
 # Software Developer - THE CURRENCY ALPHA LLC
 
-I build web interfaces, Android apps and MetaTrader tools. I work from written briefs and provide tested changes with setup notes.
+[**@THECURRENCYALPHALLC on Telegram**](https://t.me/THECURRENCYALPHALLC) · [Explore my portfolio](https://ehagiwillis.github.io/ehagiwillis/?src=readme)
 
-[Explore my portfolio](https://ehagiwillis.github.io/ehagiwillis/?src=readme) · [X](https://x.com/itsthatfxThe1)
+I build Windows and Android apps, web interfaces and MetaTrader tools. My work ranges from offline music playback and file transfers to desktop controls and trading dashboards.
 
-## Selected projects
+## Alpha Music
 
-### THE CURRENCY ALPHA
+[![Alpha Music · Open the interactive browser prototype](night.png)](https://ehagiwillis.github.io/ehagiwillis/?src=readme#alpha-music)
 
-Compare strategy settings across symbols, filter setups in the ledger and review a pending action before starting the engine. I built this three-panel MT5 Expert Advisor and offer custom EA development, debugging and dashboard work.
+The native project covers Windows and Android. It combines local playback, playlists and artist battles. The desktop project builds on [ytm-rs](https://github.com/grapedjuice/ytm-rs) under GPL-3.0-only.
 
-### Alpha Music
+[**Play Alpha Battles**](https://ehagiwillis.github.io/ehagiwillis/?src=readme#alpha-music) · [Watch the native app](https://x.com/itsthatfxThe1/status/2133636630007193708)
 
-Alpha Music for Windows and Android combines synced lyrics, offline playback, song identification and listening statistics. In Alpha Battles, listeners compare two artists by voting track by track.
+The browser prototype generates two original mixes for three rounds of voting. No account is required.
 
-[See Alpha Music in action](https://x.com/itsthatfxThe1/status/2133636630007193708)
+## More projects
 
-### Alpha Send
+| Project | What I worked on |
+| --- | --- |
+| [Alpha Send](https://ehagiwillis.github.io/ehagiwillis/?src=readme#send-demo) | Peer discovery, file transfers and a browser portal. Try the transfer simulation. |
+| [Alpha Toolkit](https://ehagiwillis.github.io/ehagiwillis/?src=readme#toolkit-demo) | Image editing, document conversion and PDF creation. Try the watermark editor. |
+| [Alpha OS](https://ehagiwillis.github.io/ehagiwillis/?src=readme#alpha-os) | Debian-based live Linux desktop and login. The 0.1 ISO is built and untested. Separate Windows desktop prototypes preceded the Linux project. |
+| [Alpha Launcher](https://ehagiwillis.github.io/ehagiwillis/?src=readme#launcher) | Android home screen with an adjustable Alpha Island. Try the layout sketch. |
+| [THE CURRENCY ALPHA](https://ehagiwillis.github.io/ehagiwillis/?src=readme#mt5) | MT5 Expert Advisor with a strategy comparison panel, setup ledger and action review. |
+| [Alpha Central Command](https://ehagiwillis.github.io/ehagiwillis/?src=readme#central) | A Windows tray dashboard for business inquiries and activity. |
+| [Glass desktop tools](https://ehagiwillis.github.io/ehagiwillis/?src=readme#glass-tools) | Custom Windows menus, icons and window styling for an existing desktop environment. |
 
-A file-sharing app that connects an Android device to another device or a browser. The Android project separates peer discovery, transfer management and a web portal so a recipient can use a browser.
+## Work with me
 
-[Try the free transfer simulation](https://ehagiwillis.github.io/ehagiwillis/?src=readme#send-demo) · Pick a destination and sample files, then pause and resume the transfer.
+[Send a project brief on Telegram](https://t.me/THECURRENCYALPHALLC) with the platform, desired change and deadline. Please omit passwords and account details.
 
-### Alpha Toolkit
-
-An Android workspace for editing images, applying watermarks and building PDF documents. The app has separate tools for image processing, document conversion and media management.
-
-[Try the free watermark editor](https://ehagiwillis.github.io/ehagiwillis/?src=readme#toolkit-demo) · Adjust the text, position and opacity, then download a sample PNG.
-
-### Alpha OS
-
-Alpha OS is a live Linux system in development. Version 0.1 focuses on booting from an ISO image so the desktop can be explored without installing it on a hard drive.
-
-**In development** · Live Linux · ISO boot · Virtual machine testing planned
-
-## About the demos
-
-The Android apps are private. This repository contains independent HTML, CSS and JavaScript demos. Both run in the browser without a sign-in. The transfer uses simulated data and the editor generates a landscape locally with Canvas.
-
-[Explore both demos](https://ehagiwillis.github.io/ehagiwillis/?src=readme)
-
-## Contact
-
-[Message me on X](https://x.com/itsthatfxThe1). Send the platform, what you want to change and your deadline. For a bug, include the steps to reproduce it. Please omit passwords and account details.
+This repository hosts independent portfolio demos. The native project sources are private.
