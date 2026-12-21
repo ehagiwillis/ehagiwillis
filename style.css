@@ -36,3 +36,11 @@ input[type=range],progress{width:100%;margin:0}
 aside{padding-top:6px}
 :focus-visible{outline:3px solid #f7bc52;outline-offset:4px}
 @media(max-width:830px){section{grid-template-columns:1fr}header{padding:42px 0 32px}.demo{padding:14px}}
+
+/* Alpha X interface illustration */
+.alpha-x-preview{border:1px solid #49635e;background:linear-gradient(135deg,#253c3b,#101820);border-radius:16px;padding:16px;color:#e7fff6}
+.ax-title{font-size:1.25rem;font-weight:750}.ax-title span{float:right;font-size:.7rem;color:#a1f1d4}
+.ax-actions,.ax-grid{display:flex;gap:8px;margin-top:12px}.ax-actions span{border:1px solid #56746d;border-radius:8px;padding:5px 8px;font-size:.75rem}
+.ax-tabs{font-size:.72rem;color:#a1f1d4;margin-top:15px}
+.ax-grid i{display:block;flex:1;aspect-ratio:1.5;border-radius:6px;background:linear-gradient(145deg,#70b99e,#263949 55%,#17222c)}
+.ax-grid i:nth-child(2n){background:linear-gradient(145deg,#a28db3,#354f68 55%,#17222c)}

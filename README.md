@@ -24,6 +24,7 @@ The browser prototype generates two original mixes for three rounds of voting. N
 | [Alpha Launcher](https://ehagiwillis.github.io/ehagiwillis/?src=readme#launcher) | Android home screen with an adjustable Alpha Island. Try the layout sketch. |
 | [THE CURRENCY ALPHA](https://ehagiwillis.github.io/ehagiwillis/?src=readme#mt5) | MT5 Expert Advisor with a strategy comparison panel, setup ledger and action review. |
 | [Alpha Central Command](https://ehagiwillis.github.io/ehagiwillis/?src=readme#central) | A Windows tray dashboard for business inquiries and activity. |
+| [Alpha X](https://github.com/ehagiwillis/Alpha-X) | Windows screenshot and video workspace with local previews, history filters and downloads. Repository access is private. |
 | [Glass desktop tools](https://ehagiwillis.github.io/ehagiwillis/?src=readme#glass-tools) | Custom Windows menus, icons and window styling for an existing desktop environment. |
 
 ## Work with me
